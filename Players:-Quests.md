@@ -1,0 +1,1 @@
+Quests can be found in all churches. The reward is money.
