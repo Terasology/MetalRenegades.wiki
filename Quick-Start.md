@@ -1,0 +1,1 @@
+The quickest way to start and set up the game is selecting the Metal Renegades gameplay template when launching the game.
