@@ -1,0 +1,1 @@
+Trading and marketplace, resources from the module, custom resource generation patterns, economy wiki
