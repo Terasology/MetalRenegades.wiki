@@ -1,0 +1,1 @@
+Can hunt deer. Every player has a pistol. Gatling Gun can be equipped with a `give gatling`. Load bullets in the quiver to shoot.
