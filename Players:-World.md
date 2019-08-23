@@ -1,0 +1,1 @@
+The world has a flat desert terrain.
