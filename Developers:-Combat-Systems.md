@@ -1,0 +1,1 @@
+Firearms as arrows, player drops with DropItemRequest
