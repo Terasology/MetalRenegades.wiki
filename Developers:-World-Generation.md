@@ -30,4 +30,4 @@ For more details on trade and markets: [Economic Systems](https://github.com/Ter
 
 The `RailRasterizer` creates rails in a zig-zag fashion and lays down rails on two adjacent sides of the provided road segments, something like in the diagram below, which leads to some inconsistencies at segment borders.
 
-![RailRasterizer Diagram](https://imgur.com/a/vI4fID4)
+[Imgur](https://i.imgur.com/6d6q1ka.png)
