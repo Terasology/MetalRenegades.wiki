@@ -32,7 +32,7 @@ The **Tasks** module works in this way. There is a _Quest Entity_ which gives yo
 ## FetchQuestSystem
 
 The `FetchQuestSystem` handles spawning and deletion of Quest Entities, inventory modification and other work when tasks or quests are completed/started.
- - `onChurchSpawn` function adds a quest entity to all churches
+ - `onChurchSpawn` adds a quest entity to all churches
  - `onQuestActivated` keeps track of the items required (for inventory management) and which quest entity gave the currently active quest
  - `onReturnTaskInitiated` changes the quest entity into a _beacon_ which the player must return to in order to complete the quest. Beacons are provided in the **Tasks** module and are used without modification
  - `onQuestComplete` removes the collected items from the player's inventory and adds the reward money to the player's wallet through the `UpdateWalletEvent` from the **Economy** module
