@@ -1,5 +1,3 @@
-Tasks module, Quest Entities and items, beacons, tasks wiki
-
 This module uses the **Tasks** module to implement quests. For more information, refer to the [Tasks](https://github.com/Terasology/Tasks) or [QuestExamples](https://github.com/Terasology/QuestExamples) modules.
 
 ## Quest Items
