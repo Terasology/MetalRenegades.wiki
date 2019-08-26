@@ -21,13 +21,13 @@ The module uses the default `BiomeProvider`from **Core**, which uses humidity an
 The module has an implementation of **DynamicCities**. Multiple cities can be spawned and have several NPCs inside them with their own behaviors, which depends on how the player interacts with them. Players can also trade with NPCs and buy/sell items in markets. All discovered cities are also shown on the player's minimap.
 
 For more details on NPC behavior: [AI](https://github.com/Terasology/MetalRenegades/wiki/Developers:-AI)
+
 For more details on trade and markets: [Economic Systems](https://github.com/Terasology/MetalRenegades/wiki/Developers:-Economic-Systems)
 
 ## Rails
 
-DynamicCities exposes certain functions of road placement which allow other modules to specify custom _road rasterizers_. MetalRenegades connects cities with rails, using the `RailRasterizer`. The `RoadManager` passes this rasterizer to the `Construction` system in DynamicCities which handles actual block placement. 
+**DynamicCities** exposes certain functions of road placement which allow other modules to specify custom _road rasterizers_. MetalRenegades connects cities with rails, using the `RailRasterizer`. The `RoadManager` passes this rasterizer to the `Construction` system in DynamicCities which handles actual block placement. 
 
 The `RailRasterizer` creates rails in a zig-zag fashion and lays down rails on two adjacent sides of the provided road segments, something like in the diagram below, which leads to some inconsistencies at segment borders.
 
-![](https://imgur.com/a/vI4fID4)
-
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/vI4fID4" data-context="false" ><a href="//imgur.com/a/vI4fID4"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
