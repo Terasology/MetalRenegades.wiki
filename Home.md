@@ -3,7 +3,7 @@ Welcome to the MetalRenegades wiki! Refer to the [Quick Start](https://github.co
 # Features
 
 * Cities
-  * The module has an implementation of dynamic cities and features settlements that evolve with time.
+  * The module has an implementation of dynamic cities and features settlements that evolve over time.
 * Characters
   * NPCs live in settlements and have their own behaviours.
 * Economy/Trading
